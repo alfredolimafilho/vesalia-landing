@@ -16,7 +16,7 @@ const API = "https://app.vesalia.com.br";
 // nunca aparecer sem preço se a API demorar. Enquanto era só a mensalidade, a
 // cópia envelhecia calada; quando a ADESÃO entrou (06/10/2026), ela passaria a
 // prometer "hoje, R$ 890 — a 1ª mensalidade" onde o servidor cobra R$ 200.
-const PRECO = { mensal: 890, anual: 801 };
+const PRECO = { mensal: 590, anual: 530 };
 let ADESAO = 200;
 let DIAS_TESTE = 30;
 
